@@ -13,7 +13,7 @@ Duerr Imports started as an import house. Today it is a US holding group with se
 - **Proplexa** builds property management software for owners and managers. [proplexa.ai](https://proplexa.ai/)
 - **HostFlow** is short-term rental management from Proplexa and Medellín Concierge. [hostflow.in](https://hostflow.in/)
 - **EminentTracker** gives eminent domain attorneys the parcels in the path of planned public projects, and who owns them, years before the notice. [eminenttracker.com](https://eminenttracker.com/)
-- **LeadGenAI** builds B2B lead systems for niche markets: a market map, a buying-signal engine, outreach and reporting. [leadgenai.io](https://leadgenai.io/)
+- **LeadGenAI** is part consulting firm, part software: it sets up B2B lead systems for niche markets where ads don't work, with a market map, buying-signal tracking, outreach and reporting. [leadgenai.io](https://leadgenai.io/)
 - **Heedful** checks FDA warning letters, recalls and import alerts daily and emails brands when one touches their ingredients, claims or competitors. [heedful.me](https://heedful.me/)
 
 ## Real estate
